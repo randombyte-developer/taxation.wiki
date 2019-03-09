@@ -22,7 +22,7 @@ taxation-rates {
 virtual-tax-account="taxes"
 ```
 
-Set your currency ID, your central "government" tax account, session duration and the tax rates here. You can also specify commands that are triggered once a session has ended.
+Set your currency ID, your central "government" tax account, session duration and the tax rates here. You can also specify commands that are triggered once a session has ended. Format duration as specified [here](https://github.com/randombyte-developer/kosp/blob/master/InstructionsForPluginUsers.md#durations-).
 
 ## `texts.conf`
 
