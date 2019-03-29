@@ -32,8 +32,9 @@ info=[
     "&2==== Tax info ====",
     "Remaining session time: %remaining_duration%",
     "Income for this session: %session_income% %currency_symbol%",
-    "Current tax rate: %tax_percentage%",
-    "Current tax due: %tax_total% %currency_symbol%"
+    "Current tax rate: %tax_percentage%%",
+    "Current tax due: %tax_total% %currency_symbol%",
+    "Total tax payed in the past: %tax_history_total% %currency_symbol%"
 ]
 taxed="&eYou have been taxed %tax_percentage%% totalling %tax_total% %currency_symbol%. You made a total of %session_income% %currency_symbol% over %session_duration%."
 ```
